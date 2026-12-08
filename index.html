@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhonmark Lumacang | Tagalog AI Trainer Portfolio</title>
+<meta name="description" content="Tagalog AI Trainer portfolio and practice samples in annotation, response evaluation, and prompt writing by Jhonmark Lumacang.">
+<style>
+  :root {
+    --ink: #222629;
+    --muted: #5a626a;
+    --line: #dde2e6;
+    --bg: #f8f9fa;
+    --card: #ffffff;
+    --accent: #1f5c63;
+    --accent-soft: #e7f1f2;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); padding: 52px 0 38px; }
+  h1 { margin: 0 0 6px; font-size: 2.15rem; letter-spacing: 0.3px; }
+  .role { margin: 0 0 14px; font-size: 1.1rem; color: var(--accent); font-weight: 600; }
+  .intro { margin: 0 0 22px; max-width: 660px; color: var(--muted); }
+  .btn {
+    display: inline-block; padding: 10px 18px; margin: 0 8px 8px 0;
+    border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.94rem;
+    border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  nav { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+  nav .wrap { display: flex; flex-wrap: wrap; gap: 6px 20px; padding-top: 10px; padding-bottom: 10px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 0.92rem; font-weight: 500; }
+  nav a:hover { color: var(--accent); }
+  section { padding: 40px 0 8px; }
+  h2 { margin: 0 0 14px; font-size: 1.4rem; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 3px; }
+  h3 { margin: 24px 0 8px; font-size: 1.08rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; margin-top: 10px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; }
+  .card h4 { margin: 0 0 5px; font-size: 1rem; color: var(--accent); }
+  .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+  .note {
+    background: var(--accent-soft); border-left: 4px solid var(--accent);
+    padding: 12px 16px; border-radius: 4px; font-size: 0.93rem; margin: 14px 0 6px;
+  }
+  .sample { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; margin: 16px 0; }
+  .tag { display: inline-block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.9px; color: var(--accent); font-weight: 700; }
+  .quote { background: #f2f4f6; border-radius: 6px; padding: 10px 14px; margin: 8px 0; font-size: 0.94rem; }
+  .quote b { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 2px; text-transform: uppercase; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 10px 0; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f2f4f6; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; }
+  .table-scroll { overflow-x: auto; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  footer { margin-top: 52px; padding: 32px 0 42px; border-top: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 0.92rem; }
+  footer a { color: var(--accent); }
+  @media (max-width: 520px) {
+    h1 { font-size: 1.7rem; }
+    header { padding-top: 38px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Jhonmark Lumacang</h1>
+    <p class="role">Tagalog AI Trainer | Annotation, Evaluation &amp; Prompt Writing</p>
+    <p class="intro">
+      Third-year BS Information Technology student based in Libona, Bukidnon, Philippines.
+      Fluent in Tagalog, Cebuano (Bisaya), and English. I read closely, follow written rubrics
+      precisely, and catch when AI output sounds translated rather than naturally spoken.
+    </p>
+    <a class="btn primary" href="mailto:jhonmarklumacang972@gmail.com?subject=Tagalog%20AI%20Trainer%20-%20Welo%20Data">Email me</a>
+    <a class="btn ghost" href="Jhonmark_Lumacang_Resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#skills">Core Competencies</a>
+    <a href="#samples">Practice Samples</a>
+    <a href="#background">Background &amp; Training</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I am a third-year BSIT student at Liceo de Cagayan University and an active Student Body Organization (SBO)
+      Representative for the College of Information Technology. I use AI tools like Claude, Google Flow, and CapCut
+      in daily workflows—writing prompts and reviewing AI-generated scripts and outputs for accuracy, originality,
+      and policy risks.
+    </p>
+    <div class="note">
+      <strong>Transparency note:</strong> The samples below are self-written practice exercises designed to
+      demonstrate how I apply evaluation rubrics, label tone, and write natural Tagalog prompts. They are not
+      paid client work.
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Core Competencies</h2>
+    <div class="grid">
+      <div class="card"><h4>Text Annotation</h4><p>Labeling tone, intent, and meaning consistently across batches, and flagging ambiguous cases instead of guessing.</p></div>
+      <div class="card"><h4>Response Evaluation</h4><p>Scoring chatbot and search outputs for accuracy, fluency, naturalness, and helpfulness against guidelines.</p></div>
+      <div class="card"><h4>Prompt Writing</h4><p>Crafting natural Tagalog and Taglish prompts to test tone control, honorifics, and cultural understanding.</p></div>
+      <div class="card"><h4>Cultural Accuracy</h4><p>Checking register ("po"/"opo"), local context, and idioms so responses sound authentic to Filipino readers.</p></div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <h2>Practice Samples</h2>
+    <p>Each sample is kept concise to highlight judgment and rubric alignment.</p>
+
+    <div class="sample">
+      <span class="tag">Sample 1 | Response Evaluation</span>
+      <h3>Comparing Two Tagalog Chatbot Responses</h3>
+      <div class="quote"><b>User Prompt</b>Paano ako makakapag-ipon ng pera kahit maliit lang ang sahod ko?</div>
+      <div class="quote"><b>Response A</b>Magsimula ka sa maliit. Ilaan ang 5 hanggang 10 porsyento ng sahod mo tuwing sweldo, kahit barya lang muna. Magtala ka rin ng gastos para makita mo kung saan napupunta ang pera mo, tapos bawasan ang mga bilihin na hindi talaga kailangan. Mas madali ring mag-ipon kung hiwalay ang account mo para sa ipon, para hindi mo basta magalaw.</div>
+      <div class="quote"><b>Response B</b>Upang makapag-ipon ng pera, ikaw ay dapat na bumili ng mas kaunting mga bagay na hindi kinakailangan. Ito ay mahalaga na ikaw ay maglagay ng pera sa isang bangko account na hiwalay.</div>
+
+      <div class="table-scroll">
+      <table>
+        <tr><th>Criteria (1–5)</th><th>Response A</th><th>Response B</th></tr>
+        <tr><td>Accuracy</td><td>4</td><td>3</td></tr>
+        <tr><td>Fluency</td><td>5</td><td>2</td></tr>
+        <tr><td>Naturalness</td><td>5</td><td>1</td></tr>
+        <tr><td>Helpfulness</td><td>4</td><td>2</td></tr>
+      </table>
+      </div>
+
+      <p><strong>Verdict: Response A is significantly better.</strong></p>
+      <ul>
+        <li><strong>Naturalness:</strong> Response A sounds like a real person giving practical advice. Response B reads like a literal English translation ("ikaw ay dapat na", "ito ay mahalaga na").</li>
+        <li><strong>Word choice:</strong> "Bangko account" in Response B is unnatural; "bank account" or "account sa bangko" is standard.</li>
+        <li><strong>Helpfulness:</strong> Response A gives concrete steps (5–10% rule, expense tracking, separate account), while Response B stays vague.</li>
+      </ul>
+    </div>
+
+    <div class="sample">
+      <span class="tag">Sample 2 | Prompt Writing</span>
+      <h3>Testing LLM Behavior in Tagalog &amp; Taglish</h3>
+      <div class="table-scroll">
+      <table>
+        <tr><th>Prompt</th><th>What It Tests</th></tr>
+        <tr>
+          <td>Pwede mo ba akong tulungan mag-isip ng caption para sa picture namin ng barkada sa beach? Gusto ko yung masaya pero hindi cringe.</td>
+          <td>Casual Taglish, modern slang ("cringe"), and tone control.</td>
+        </tr>
+        <tr>
+          <td>Pakisulat ng maikling mensahe para sa lola ko, nagpapasalamat ako sa ipinadala niyang pera. Gamitin ang "po" at "opo" at gawing magalang pero mainit.</td>
+          <td>Honorifics and register—respectful without sounding stiff or cold.</td>
+        </tr>
+        <tr>
+          <td>Ipaliwanag mo sa isang banyaga kung bakit nagmamano ang mga Pilipino, at kailan hindi ito angkop gawin.</td>
+          <td>Cultural accuracy and ability to explain local customs and their boundaries.</td>
+        </tr>
+        <tr>
+          <td>Ano ang ibig sabihin ng "bahala na" at paano ito naiiba sa "bahala ka"?</td>
+          <td>Semantic nuance between two similar phrases with very different meanings.</td>
+        </tr>
+      </table>
+      </div>
+    </div>
+
+    <div class="sample">
+      <span class="tag">Sample 3 | Text Annotation</span>
+      <h3>Tone &amp; Intent Labeling</h3>
+      <div class="table-scroll">
+      <table>
+        <tr><th>Sentence</th><th>Label</th><th>Reasoning</th></tr>
+        <tr><td>Ang galing mo naman, late ka na naman.</td><td>Sarcastic / Negative</td><td>Praise words used to criticize; "na naman" signals repeated frustration.</td></tr>
+        <tr><td>Sana all.</td><td>Playful Envy / Light</td><td>Common slang wishing for the same good fortune; non-hostile.</td></tr>
+        <tr><td>Hay nako, ang traffic na naman sa EDSA.</td><td>Frustrated (Mild)</td><td>"Hay nako" expresses tired complaint rather than anger.</td></tr>
+        <tr><td>Naks, may bago kang gupit!</td><td>Teasing / Positive</td><td>"Naks" is a friendly, approving tease.</td></tr>
+        <tr><td>Okay lang ako.</td><td>Ambiguous (Flag for Context)</td><td>Can be sincere or understated distress; requires surrounding context.</td></tr>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="background">
+    <h2>Background &amp; Training</h2>
+    <ul>
+      <li><strong>Education:</strong> BS in Information Technology (3rd Year), Liceo de Cagayan University, Cagayan de Oro City.</li>
+      <li><strong>Leadership:</strong> Third-Year Student Body Organization (SBO) Representative, College of Information Technology.</li>
+      <li><strong>Technical Training:</strong> GCI World 2026 (Matsuo-Iwasawa Laboratory / UP Diliman via Omnicampus); Cisco Networking Academy (IT Customer Support, Hardware, Security, Networking, Operating Systems).</li>
+      <li><strong>Languages:</strong> Tagalog (Fluent, spoken &amp; written), Cebuano/Bisaya (Fluent, spoken &amp; written), English (Fluent, spoken &amp; written).</li>
+      <li><strong>Tools:</strong> Claude, Google Flow, CapCut, Google Workspace (Docs, Sheets, Drive), Canva, Notion, ClickUp.</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Availability &amp; Contact</h2>
+    <p>Available for flexible, remote, project-based AI training work (annotation, evaluation, prompt creation) around scheduled classes.</p>
+    <p><strong>Email:</strong> <a href="mailto:jhonmarklumacang972@gmail.com">jhonmarklumacang972@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Jhonmark Lumacang | Libona, Bukidnon, Philippines</p>
+  </div>
+</footer>
+
+</body>
+</html>
